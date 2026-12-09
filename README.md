@@ -2,8 +2,6 @@
 
 Site web pour les touristes qui veulent découvrir le Bénin : activités et visites, hôtels, restaurants, loisirs et infos pratiques. Le site est livré dans une image Docker et déployé sur un serveur Linux avec deux scripts bash écrits par l'équipe.
 
-Le site (HTML et CSS) est dans `site/`. Ce qui est évalué dans ce projet, c'est ce qu'il y a autour : GitHub, Linux, scripts et Docker.
-
 ## L'équipe
 
 | Membre | Rôle |
@@ -32,7 +30,8 @@ projet-final/
 
 ## Installer sur un serveur neuf
 
-Prérequis : Ubuntu (WSL ou Multipass) avec Git et Docker installés. Vérification :
+Prérequis : Ubuntu (WSL ou Multipass) avec Git et Docker installés. 
+Vérification :
 
 ```bash
 git --version
@@ -71,7 +70,7 @@ echo "127.0.0.1 projet-final.test" | sudo tee -a /etc/hosts
 ### 4. Vérifier
 
 ```bash
-curl http://<votre-equipe>.test:8081
+curl http://projet-final.test:8081
 ```
 
 Le HTML du site doit s'afficher. Dans un navigateur, ouvrez `http://projet-final.test:8081`.
@@ -137,7 +136,7 @@ docker run -d --name site -p 8081:80 projet-final
 
 ![Statistiques](docs/capture-stats.png)
 
-### `curl http://<votre-equipe>.test:8081`
+### `curl http://projet-final.test:8081`
 
 ![Réponse de curl](docs/capture-curl.png)
 
