@@ -1,0 +1,145 @@
+/* ---------- Couleurs (modifiables ici) ---------- */
+:root {
+  --vert: #0b6b3a;
+  --nuit: #10261d;
+  --soleil: #f2b705;
+  --laterite: #b8442b;
+  --lagune: #1d6f8c;
+  --papier: #fbfbf8;
+  --gris: #4a5a52;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: "Nunito Sans", Arial, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--nuit);
+  background: var(--papier);
+}
+
+h1, h2, h3 {
+  font-family: "Bricolage Grotesque", Arial, sans-serif;
+  line-height: 1.1;
+  margin: 0;
+}
+
+a:focus-visible { outline: 3px solid var(--soleil); outline-offset: 3px; }
+
+/* ---------- Menu ---------- */
+.menu {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+  padding: 0.8rem 5%;
+  background: var(--nuit);
+}
+.logo {
+  font-family: "Bricolage Grotesque", Arial, sans-serif;
+  font-weight: 800;
+  font-size: 1.4rem;
+  color: var(--soleil);
+  text-decoration: none;
+}
+.menu nav { display: flex; flex-wrap: wrap; gap: 0.3rem 1.2rem; }
+.menu nav a { color: white; text-decoration: none; }
+.menu nav a:hover { color: var(--soleil); }
+
+/* ---------- Accueil ---------- */
+.hero {
+  padding: 5rem 5% 4rem;
+  color: white;
+  background:
+    radial-gradient(circle at 85% 20%, var(--soleil) 0 9%, transparent 9.2%),
+    linear-gradient(160deg, var(--vert), var(--nuit));
+}
+.hero h1 {
+  font-weight: 800;
+  font-size: clamp(2.2rem, 7vw, 4.6rem);
+  max-width: 14ch;
+}
+.hero p { max-width: 55ch; margin: 1.5rem 0 2rem; }
+
+.bouton {
+  display: inline-block;
+  padding: 0.8rem 1.6rem;
+  background: var(--soleil);
+  color: var(--nuit);
+  font-weight: 700;
+  border-radius: 999px;
+  text-decoration: none;
+}
+.bouton:hover { background: white; }
+
+/* Bande décorative inspirée des tissus et des appliqués d'Abomey */
+.motif {
+  height: 18px;
+  background:
+    linear-gradient(135deg, var(--laterite) 25%, transparent 25%) -9px 0 / 18px 18px,
+    linear-gradient(225deg, var(--laterite) 25%, transparent 25%) -9px 0 / 18px 18px,
+    linear-gradient(315deg, var(--soleil) 25%, transparent 25%) 0 0 / 18px 18px,
+    linear-gradient(45deg, var(--soleil) 25%, var(--nuit) 25%) 0 0 / 18px 18px;
+}
+
+/* ---------- Sections ---------- */
+main section { padding: 3.5rem 5% 1rem; max-width: 1200px; margin: 0 auto; }
+h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); color: var(--vert); }
+.intro { max-width: 60ch; color: var(--gris); margin: 0.6rem 0 1.8rem; }
+.note { margin-top: 1.5rem; color: var(--gris); }
+
+.grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.2rem;
+}
+
+.carte {
+  padding: 1.3rem;
+  background: white;
+  border: 1px solid #dfe5e1;
+  border-left: 6px solid var(--vert);
+  border-radius: 6px;
+}
+#hotels .carte { border-left-color: var(--lagune); }
+#restaurants .carte { border-left-color: var(--laterite); }
+#loisirs .carte { border-left-color: var(--soleil); }
+
+.carte h3 { font-size: 1.25rem; margin: 0.3rem 0 0.5rem; }
+.carte p { margin: 0; color: var(--gris); }
+.lieu { font-weight: 700; font-size: 0.9rem; color: var(--laterite); }
+.etiquette {
+  display: inline-block;
+  margin-top: 0.8rem;
+  padding: 0.15rem 0.7rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: white;
+  background: var(--lagune);
+  border-radius: 999px;
+}
+
+/* ---------- Infos pratiques ---------- */
+.infos ul { padding-left: 1.2rem; max-width: 70ch; }
+.infos li { margin-bottom: 0.7rem; }
+
+/* ---------- Pied de page ---------- */
+footer {
+  margin-top: 4rem;
+  padding: 2rem 5%;
+  text-align: center;
+  color: white;
+  background: var(--nuit);
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 600px) {
+  .hero { padding-top: 3rem; }
+}
