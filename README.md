@@ -126,21 +126,24 @@ docker run -d --name site -p 8081:80 projet-final
 - Fusion en **Squash and merge** uniquement. Les branches fusionnées sont supprimées automatiquement.
 - Le ruleset sur `main` bloque les push directs et exige au moins une approbation.
 
-## Captures d'écran
+## Captures d'écran du projet
 
-### `./scripts/deploy.sh` qui réussit
+### 1. Déploiement réussi
+
+Cette capture montre l'exécution réussie du script de déploiement.
 
 ![Déploiement réussi](docs/capture-deploy.png)
 
-### `./scripts/stats.sh`
+### 2. Statistiques du projet
+
+Cette capture présente les statistiques générées par le script.
 
 ![Statistiques](docs/capture-stats.png)
 
-### `curl http://projet-final.test:8081`
+### 3. Test CURL
 
-![Réponse de curl](docs/capture-curl.png)
+Cette capture montre la réponse du serveur après une requête CURL.
 
-
-
+![Réponse CURL](docs/capture-curl.png)
 
 
