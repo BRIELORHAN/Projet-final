@@ -15,9 +15,10 @@ docker rm -f site 2>/dev/null || true
 
 # Lancer le nouveau conteneur sur le port 8081
 docker run -d --name site -p 8081:80 projet-final || exit 1
+sleep 5
 
 # Vérifier que le site répond
-if curl -fsS http://projet-final.test:8081; then
+if curl -fsS http://localhost:8081; then
     echo "Déploiement réussi"
 else
     echo "Échec du déploiement"
